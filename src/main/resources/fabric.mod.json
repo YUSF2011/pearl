@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "pearl-momentum",
+	"version": "${version}",
+	"name": "Pearl Momentum",
+	"description": "Keep your momentum through ender pearls, like 26.2.",
+	"environment": "*",
+	"mixins": ["pearl-momentum.mixins.json"],
+	"depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25" }
+}
